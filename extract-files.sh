@@ -99,7 +99,7 @@ cp $out/dtb ./images/dtb.img
 echo "Done"
 
 # Prebuilt images
-for image in dtbo odm vendor vendor_dlkm; do
+for image in dtbo vendor_dlkm system_dlkm; do
     echo "Copying $image"
     cp $(get_path $image.img) images/$image.img
 done
